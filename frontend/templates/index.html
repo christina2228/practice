@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prediction</title>
+</head>
+<body>
+  <h2>Linear Regression Prediction</h2>
+  <form method="POST">
+    <input type="text" name="features" placeholder="Enter values, e.g. 1, 2, 3" required>
+    <button type="submit">Predict</button>
+  </form>
+  {% if prediction is not none %}
+    <h3>Result: {{ prediction }}</h3>
+  {% endif %}
+</body>
+</html>
